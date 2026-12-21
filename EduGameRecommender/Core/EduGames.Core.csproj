@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>EduGames.Core</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- База ігор вбудована в збірку; поруч із exe її можна перекрити власним games.json -->
+    <EmbeddedResource Include="Data\games.json" LogicalName="games.json" />
+  </ItemGroup>
+
+</Project>

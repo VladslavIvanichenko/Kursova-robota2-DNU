@@ -1,0 +1,267 @@
+<Window x:Class="EduGames.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Підбір розвивальних ігор"
+        Width="1200" Height="780" MinWidth="1000" MinHeight="620"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource Canvas}"
+        Foreground="{StaticResource Ink}"
+        FontFamily="Segoe UI" FontSize="13">
+
+    <TabControl BorderThickness="0" Background="Transparent" Padding="0">
+        <TabControl.Resources>
+            <Style TargetType="TabItem">
+                <Setter Property="FontSize" Value="14"/>
+                <Setter Property="Padding" Value="18,7"/>
+            </Style>
+        </TabControl.Resources>
+
+        <!-- ============ Вкладка 1: підбір ігор ============ -->
+        <TabItem Header="Підбір ігор">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="390"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Профіль користувача -->
+                <Border Grid.Column="0" Background="{StaticResource Surface}"
+                        BorderBrush="{StaticResource Line}" BorderThickness="0,0,1,0">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel Margin="22,18,22,8">
+                                <TextBlock Style="{StaticResource SectionTitle}" Text="Ваш профіль"/>
+
+                                <Grid>
+                                    <TextBlock Style="{StaticResource FieldLabel}" Text="Вік" Margin="0,4,0,4"/>
+                                    <TextBlock HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"
+                                               Foreground="{StaticResource Accent}" FontWeight="SemiBold"
+                                               Text="{Binding Value, ElementName=AgeSlider, StringFormat={}{0:0} р.}"/>
+                                </Grid>
+                                <Slider x:Name="AgeSlider" Minimum="3" Maximum="60" Value="12"
+                                        TickFrequency="1" IsSnapToTickEnabled="True"/>
+
+                                <TextBlock Style="{StaticResource FieldLabel}" Text="Платформи"/>
+                                <WrapPanel x:Name="PlatformPanel">
+                                    <CheckBox Content="PC" Tag="PC" Margin="0,0,14,6"/>
+                                    <CheckBox Content="PlayStation" Tag="PlayStation" Margin="0,0,14,6"/>
+                                    <CheckBox Content="Xbox" Tag="Xbox" Margin="0,0,14,6"/>
+                                    <CheckBox Content="Switch" Tag="Switch" Margin="0,0,14,6"/>
+                                    <CheckBox Content="Телефон" Tag="Mobile" Margin="0,0,14,6"/>
+                                    <CheckBox Content="Браузер" Tag="Web" Margin="0,0,14,6"/>
+                                </WrapPanel>
+                                <TextBlock Foreground="{StaticResource Muted}" FontSize="12"
+                                           Text="Якщо нічого не обрано, платформа не обмежується."/>
+
+                                <TextBlock Style="{StaticResource FieldLabel}" Text="Режим гри"/>
+                                <ComboBox x:Name="ModeBox" SelectedIndex="0" Padding="6,4">
+                                    <ComboBoxItem Content="Будь-який"/>
+                                    <ComboBoxItem Content="Лише одиночний"/>
+                                    <ComboBoxItem Content="Лише з іншими гравцями"/>
+                                </ComboBox>
+
+                                <Grid>
+                                    <TextBlock Style="{StaticResource FieldLabel}" Text="Час на одну сесію"/>
+                                    <TextBlock HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"
+                                               Foreground="{StaticResource Accent}" FontWeight="SemiBold"
+                                               Text="{Binding Value, ElementName=TimeSlider, StringFormat={}{0:0} хв}"/>
+                                </Grid>
+                                <Slider x:Name="TimeSlider" Minimum="5" Maximum="180" Value="45"
+                                        TickFrequency="5" IsSnapToTickEnabled="True"/>
+
+                                <CheckBox x:Name="FreeCheck" Margin="0,14,0,0"
+                                          Content="Лише ігри з безкоштовною версією"/>
+
+                                <TextBlock Style="{StaticResource FieldLabel}" Text="Що хочете розвивати"/>
+                                <TextBlock Foreground="{StaticResource Muted}" FontSize="12" Margin="0,0,0,6"
+                                           TextWrapping="Wrap"
+                                           Text="Оцініть важливість кожної навички від 0 (не цікавить) до 5 (найважливіше)."/>
+                                <ItemsControl x:Name="SkillsList">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <Grid Margin="0,3">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="150"/>
+                                                    <ColumnDefinition Width="*"/>
+                                                    <ColumnDefinition Width="24"/>
+                                                </Grid.ColumnDefinitions>
+                                                <TextBlock Text="{Binding Name}" VerticalAlignment="Center"/>
+                                                <Slider Grid.Column="1" Minimum="0" Maximum="5"
+                                                        TickFrequency="1" IsSnapToTickEnabled="True"
+                                                        VerticalAlignment="Center"
+                                                        Value="{Binding Value, Mode=TwoWay}"/>
+                                                <TextBlock Grid.Column="2" HorizontalAlignment="Right" VerticalAlignment="Center"
+                                                           Foreground="{StaticResource Accent}" FontWeight="SemiBold"
+                                                           Text="{Binding Value, StringFormat={}{0:0}}"/>
+                                            </Grid>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                            </StackPanel>
+                        </ScrollViewer>
+
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="22,10,22,18">
+                            <Button Style="{StaticResource PrimaryButton}" Content="Підібрати ігри" Click="OnRecommend"/>
+                            <Button Style="{StaticResource SecondaryButton}" Content="Скинути" Margin="10,0,0,0" Click="OnReset"/>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <!-- Результати -->
+                <Grid Grid.Column="1" Margin="26,18,26,0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <StackPanel Grid.Row="0" Margin="0,0,0,12">
+                        <TextBlock x:Name="StatusText" Style="{StaticResource SectionTitle}" Margin="0,0,0,4"
+                                   TextWrapping="Wrap"
+                                   Text="Вкажіть вік, платформи та навички ліворуч і натисніть «Підібрати ігри»."/>
+                        <TextBlock Foreground="{StaticResource Muted}" TextWrapping="Wrap"
+                                   Text="Синім позначено навички, які ви обрали. Крапки показують, наскільки сильно гра розвиває навичку (від 0 до 5)."/>
+                    </StackPanel>
+
+                    <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                        <ItemsControl x:Name="ResultsList">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Background="{StaticResource Surface}" BorderBrush="{StaticResource Line}"
+                                            BorderThickness="1" CornerRadius="6" Padding="18,14" Margin="0,0,0,12">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto"/>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Grid.Column="0" Text="{Binding Rank}" Width="34"
+                                                       FontSize="22" FontWeight="SemiBold"
+                                                       Foreground="{StaticResource Muted}" VerticalAlignment="Top"/>
+
+                                            <StackPanel Grid.Column="1">
+                                                <TextBlock Text="{Binding Name}" FontSize="17" FontWeight="SemiBold"
+                                                           TextWrapping="Wrap"/>
+                                                <TextBlock Text="{Binding Meta}" Foreground="{StaticResource Muted}"
+                                                           FontSize="12" Margin="0,2,0,0" TextWrapping="Wrap"/>
+                                                <TextBlock Text="{Binding Description}" Margin="0,8,0,0" TextWrapping="Wrap"/>
+
+                                                <ItemsControl ItemsSource="{Binding Skills}" Margin="0,10,0,0">
+                                                    <ItemsControl.ItemsPanel>
+                                                        <ItemsPanelTemplate>
+                                                            <WrapPanel/>
+                                                        </ItemsPanelTemplate>
+                                                    </ItemsControl.ItemsPanel>
+                                                    <ItemsControl.ItemTemplate>
+                                                        <DataTemplate>
+                                                            <Border x:Name="Chip" Background="{StaticResource Chip}"
+                                                                    CornerRadius="3" Padding="8,3" Margin="0,0,6,6">
+                                                                <TextBlock x:Name="ChipText" Text="{Binding Label}" FontSize="12"
+                                                                           Foreground="{StaticResource Muted}"/>
+                                                            </Border>
+                                                            <DataTemplate.Triggers>
+                                                                <DataTrigger Binding="{Binding IsTarget}" Value="True">
+                                                                    <Setter TargetName="Chip" Property="Background" Value="{StaticResource AccentSoft}"/>
+                                                                    <Setter TargetName="ChipText" Property="Foreground" Value="{StaticResource Accent}"/>
+                                                                    <Setter TargetName="ChipText" Property="FontWeight" Value="SemiBold"/>
+                                                                </DataTrigger>
+                                                            </DataTemplate.Triggers>
+                                                        </DataTemplate>
+                                                    </ItemsControl.ItemTemplate>
+                                                </ItemsControl>
+
+                                                <Expander Header="Чому рекомендовано" Margin="0,4,0,0">
+                                                    <TextBlock Text="{Binding Explanation}" TextWrapping="Wrap"
+                                                               Foreground="{StaticResource Muted}" Margin="4,6,0,2"/>
+                                                </Expander>
+                                            </StackPanel>
+
+                                            <StackPanel Grid.Column="2" Width="96" Margin="16,0,0,0">
+                                                <TextBlock Text="{Binding ScoreText}" FontSize="26" FontWeight="SemiBold"
+                                                           Foreground="{StaticResource Accent}" HorizontalAlignment="Right"/>
+                                                <ProgressBar Minimum="0" Maximum="100" Value="{Binding ScorePercent, Mode=OneWay}"
+                                                             Height="6" Margin="0,4,0,0" BorderThickness="0"
+                                                             Foreground="{StaticResource Accent}"
+                                                             Background="{StaticResource Line}"/>
+                                            </StackPanel>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+
+                    <Expander x:Name="RejectedExpander" Grid.Row="2" Margin="0,4,0,12" Visibility="Collapsed"
+                              Header="Відхилені ігри">
+                        <ScrollViewer MaxHeight="170" VerticalScrollBarVisibility="Auto" Margin="0,6,0,0">
+                            <ItemsControl x:Name="RejectedList">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Text="{Binding Line}" TextWrapping="Wrap" FontSize="12"
+                                                   Foreground="{StaticResource Muted}" Margin="0,0,0,4"/>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Expander>
+                </Grid>
+            </Grid>
+        </TabItem>
+
+        <!-- ============ Вкладка 2: база знань ============ -->
+        <TabItem Header="База знань">
+            <Grid Margin="24,18,24,18">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="380"/>
+                </Grid.ColumnDefinitions>
+
+                <DockPanel Grid.Column="0" Margin="0,0,20,0">
+                    <TextBlock DockPanel.Dock="Top" Style="{StaticResource SectionTitle}" Text="База фактів: ігри"/>
+                    <DataGrid x:Name="GamesGrid" AutoGenerateColumns="False" IsReadOnly="True"
+                              HeadersVisibility="Column" GridLinesVisibility="Horizontal"
+                              HorizontalGridLinesBrush="{StaticResource Line}"
+                              Background="{StaticResource Surface}" BorderBrush="{StaticResource Line}"
+                              RowHeaderWidth="0" CanUserAddRows="False">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Назва" Binding="{Binding Name}" Width="2*"/>
+                            <DataGridTextColumn Header="Жанр" Binding="{Binding Genre}" Width="1.4*"/>
+                            <DataGridTextColumn Header="Вік" Binding="{Binding AgeRange}" Width="*"/>
+                            <DataGridTextColumn Header="Платформи" Binding="{Binding PlatformsText}" Width="1.6*"/>
+                            <DataGridTextColumn Header="Хв" Binding="{Binding Minutes}" Width="0.6*"/>
+                            <DataGridTextColumn Header="Режим" Binding="{Binding ModeText}" Width="1.1*"/>
+                            <DataGridTextColumn Header="Безкошт." Binding="{Binding FreeText}" Width="0.9*"/>
+                            <DataGridTextColumn Header="Рейтинг" Binding="{Binding Rating}" Width="0.8*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+
+                <DockPanel Grid.Column="1">
+                    <TextBlock DockPanel.Dock="Top" Style="{StaticResource SectionTitle}" Text="База правил"/>
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <ItemsControl x:Name="RulesList">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Background="{StaticResource Surface}" BorderBrush="{StaticResource Line}"
+                                            BorderThickness="1" CornerRadius="4" Padding="12,8" Margin="0,0,0,8">
+                                        <StackPanel>
+                                            <TextBlock Text="{Binding Title}" FontWeight="SemiBold"
+                                                       Foreground="{StaticResource Accent}"/>
+                                            <TextBlock Text="{Binding Text}" TextWrapping="Wrap" Margin="0,3,0,0"/>
+                                        </StackPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </DockPanel>
+            </Grid>
+        </TabItem>
+    </TabControl>
+</Window>

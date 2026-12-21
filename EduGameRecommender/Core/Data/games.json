@@ -1,0 +1,629 @@
+[
+  {
+    "name": "Portal 2",
+    "genre": "Головоломка",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "minAge": 12,
+    "maxAge": 99,
+    "sessionMinutes": 45,
+    "mode": "Both",
+    "hasFreeVersion": false,
+    "rating": 9.5,
+    "description": "Головоломка від першої особи: треба прокладати шлях за допомогою порталів і фізики.",
+    "skills": {
+      "Logic": 5,
+      "Spatial": 5,
+      "Planning": 4,
+      "Attention": 3,
+      "Creativity": 2
+    }
+  },
+  {
+    "name": "The Witness",
+    "genre": "Головоломка",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch",
+      "Mobile"
+    ],
+    "minAge": 10,
+    "maxAge": 99,
+    "sessionMinutes": 60,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 8.8,
+    "description": "Острів із сотнями лінійних головоломок, правила яких треба відкривати самостійно.",
+    "skills": {
+      "Logic": 5,
+      "Attention": 4,
+      "Spatial": 3,
+      "Memory": 2,
+      "Planning": 2
+    }
+  },
+  {
+    "name": "Baba Is You",
+    "genre": "Головоломка",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "minAge": 10,
+    "maxAge": 99,
+    "sessionMinutes": 40,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 9.2,
+    "description": "Правила рівня складаються зі слів, які можна пересувати і змінювати.",
+    "skills": {
+      "Logic": 5,
+      "Planning": 4,
+      "Creativity": 3,
+      "Language": 2
+    }
+  },
+  {
+    "name": "Monument Valley",
+    "genre": "Головоломка",
+    "platforms": [
+      "Mobile",
+      "PC"
+    ],
+    "minAge": 6,
+    "maxAge": 99,
+    "sessionMinutes": 20,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 8.7,
+    "description": "Неможлива архітектура та оптичні ілюзії: геометрію світу треба змінювати.",
+    "skills": {
+      "Spatial": 5,
+      "Logic": 3,
+      "Attention": 3,
+      "Creativity": 2
+    }
+  },
+  {
+    "name": "Human Resource Machine",
+    "genre": "Програмування-головоломка",
+    "platforms": [
+      "PC",
+      "Switch",
+      "Mobile"
+    ],
+    "minAge": 12,
+    "maxAge": 99,
+    "sessionMinutes": 40,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 8.8,
+    "description": "Головоломки у вигляді простих програм для офісного працівника.",
+    "skills": {
+      "Logic": 5,
+      "Planning": 4,
+      "Math": 3,
+      "Attention": 2
+    }
+  },
+  {
+    "name": "Lightbot",
+    "genre": "Програмування",
+    "platforms": [
+      "Mobile",
+      "Web"
+    ],
+    "minAge": 5,
+    "maxAge": 14,
+    "sessionMinutes": 20,
+    "mode": "Single",
+    "hasFreeVersion": true,
+    "rating": 8.0,
+    "description": "Основи алгоритмів: послідовності команд, цикли та процедури для робота.",
+    "skills": {
+      "Logic": 4,
+      "Planning": 4,
+      "Math": 2,
+      "Attention": 2,
+      "Spatial": 2
+    }
+  },
+  {
+    "name": "ScratchJr",
+    "genre": "Творче програмування",
+    "platforms": [
+      "Mobile"
+    ],
+    "minAge": 5,
+    "maxAge": 7,
+    "sessionMinutes": 30,
+    "mode": "Single",
+    "hasFreeVersion": true,
+    "rating": 8.2,
+    "description": "Візуальне програмування для найменших: анімації та історії з блоків.",
+    "skills": {
+      "Creativity": 4,
+      "Logic": 3,
+      "Planning": 3,
+      "Language": 1
+    }
+  },
+  {
+    "name": "Scratch",
+    "genre": "Творче програмування",
+    "platforms": [
+      "Web",
+      "PC"
+    ],
+    "minAge": 8,
+    "maxAge": 99,
+    "sessionMinutes": 45,
+    "mode": "Single",
+    "hasFreeVersion": true,
+    "rating": 9.0,
+    "description": "Візуальне середовище, де можна створювати власні ігри та анімації.",
+    "skills": {
+      "Creativity": 5,
+      "Logic": 4,
+      "Planning": 3,
+      "Math": 2
+    }
+  },
+  {
+    "name": "Minecraft",
+    "genre": "Пісочниця",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch",
+      "Mobile"
+    ],
+    "minAge": 7,
+    "maxAge": 99,
+    "sessionMinutes": 60,
+    "mode": "Both",
+    "hasFreeVersion": false,
+    "rating": 9.5,
+    "description": "Пісочниця з будівництвом, ресурсами та необмеженою творчістю.",
+    "skills": {
+      "Creativity": 5,
+      "Planning": 4,
+      "Spatial": 4,
+      "Logic": 3,
+      "Math": 1
+    }
+  },
+  {
+    "name": "Kerbal Space Program",
+    "genre": "Симулятор",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "minAge": 10,
+    "maxAge": 99,
+    "sessionMinutes": 90,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 9.0,
+    "description": "Конструювання ракет і космічні місії з реалістичною орбітальною механікою.",
+    "skills": {
+      "Planning": 5,
+      "Math": 4,
+      "Spatial": 4,
+      "Knowledge": 4,
+      "Logic": 3,
+      "Creativity": 3
+    }
+  },
+  {
+    "name": "Civilization VI",
+    "genre": "Стратегія",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch",
+      "Mobile"
+    ],
+    "minAge": 12,
+    "maxAge": 99,
+    "sessionMinutes": 120,
+    "mode": "Both",
+    "hasFreeVersion": false,
+    "rating": 8.9,
+    "description": "Покрокова стратегія розвитку цивілізації від давнини до майбутнього.",
+    "skills": {
+      "Planning": 5,
+      "Knowledge": 3,
+      "Logic": 3,
+      "Math": 2,
+      "Memory": 2
+    }
+  },
+  {
+    "name": "Cities: Skylines",
+    "genre": "Містобудівний симулятор",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "minAge": 12,
+    "maxAge": 99,
+    "sessionMinutes": 90,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 8.6,
+    "description": "Проєктування міста: дороги, ресурси, бюджет і потреби жителів.",
+    "skills": {
+      "Planning": 5,
+      "Creativity": 4,
+      "Math": 3,
+      "Logic": 3,
+      "Spatial": 3,
+      "Knowledge": 2
+    }
+  },
+  {
+    "name": "Factorio",
+    "genre": "Симулятор автоматизації",
+    "platforms": [
+      "PC"
+    ],
+    "minAge": 12,
+    "maxAge": 99,
+    "sessionMinutes": 120,
+    "mode": "Both",
+    "hasFreeVersion": false,
+    "rating": 9.4,
+    "description": "Побудова та оптимізація автоматизованих виробничих ліній.",
+    "skills": {
+      "Logic": 5,
+      "Planning": 5,
+      "Math": 3,
+      "Spatial": 3,
+      "Attention": 2
+    }
+  },
+  {
+    "name": "Papers, Please",
+    "genre": "Симулятор",
+    "platforms": [
+      "PC",
+      "Mobile"
+    ],
+    "minAge": 16,
+    "maxAge": 99,
+    "sessionMinutes": 30,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 8.7,
+    "description": "Перевірка документів на кордоні: увага до деталей і прийняття рішень.",
+    "skills": {
+      "Attention": 5,
+      "Logic": 3,
+      "Memory": 3,
+      "Planning": 2
+    }
+  },
+  {
+    "name": "Gorogoa",
+    "genre": "Головоломка",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch",
+      "Mobile"
+    ],
+    "minAge": 10,
+    "maxAge": 99,
+    "sessionMinutes": 30,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 8.5,
+    "description": "Ілюстрована головоломка, де зображення накладаються і змінюють одне одного.",
+    "skills": {
+      "Spatial": 4,
+      "Logic": 4,
+      "Attention": 3,
+      "Creativity": 2
+    }
+  },
+  {
+    "name": "Machinarium",
+    "genre": "Квест-головоломка",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Switch",
+      "Mobile"
+    ],
+    "minAge": 8,
+    "maxAge": 99,
+    "sessionMinutes": 45,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 8.7,
+    "description": "Пригода маленького робота з головоломками та інвентарем.",
+    "skills": {
+      "Logic": 4,
+      "Attention": 3,
+      "Creativity": 3,
+      "Spatial": 2,
+      "Memory": 2
+    }
+  },
+  {
+    "name": "Tetris",
+    "genre": "Головоломка",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch",
+      "Mobile",
+      "Web"
+    ],
+    "minAge": 6,
+    "maxAge": 99,
+    "sessionMinutes": 15,
+    "mode": "Both",
+    "hasFreeVersion": true,
+    "rating": 8.8,
+    "description": "Класична гра на просторове мислення та швидкість реакції.",
+    "skills": {
+      "Spatial": 5,
+      "Attention": 4,
+      "Planning": 3,
+      "Memory": 1
+    }
+  },
+  {
+    "name": "Lumosity",
+    "genre": "Тренажер мозку",
+    "platforms": [
+      "Mobile",
+      "Web"
+    ],
+    "minAge": 14,
+    "maxAge": 99,
+    "sessionMinutes": 10,
+    "mode": "Single",
+    "hasFreeVersion": true,
+    "rating": 7.5,
+    "description": "Короткі щоденні вправи на пам’ять, увагу та швидкість мислення.",
+    "skills": {
+      "Memory": 5,
+      "Attention": 5,
+      "Logic": 3,
+      "Math": 3,
+      "Language": 2
+    }
+  },
+  {
+    "name": "Duolingo",
+    "genre": "Вивчення мов",
+    "platforms": [
+      "Mobile",
+      "Web"
+    ],
+    "minAge": 8,
+    "maxAge": 99,
+    "sessionMinutes": 15,
+    "mode": "Single",
+    "hasFreeVersion": true,
+    "rating": 8.5,
+    "description": "Гейміфіковані короткі уроки іноземних мов.",
+    "skills": {
+      "Language": 5,
+      "Memory": 4,
+      "Knowledge": 2,
+      "Attention": 2
+    }
+  },
+  {
+    "name": "Khan Academy Kids",
+    "genre": "Навчальна гра",
+    "platforms": [
+      "Mobile"
+    ],
+    "minAge": 2,
+    "maxAge": 8,
+    "sessionMinutes": 20,
+    "mode": "Single",
+    "hasFreeVersion": true,
+    "rating": 8.8,
+    "description": "Безкоштовні ігри, історії та завдання з читання, математики й творчості.",
+    "skills": {
+      "Language": 4,
+      "Math": 3,
+      "Memory": 2,
+      "Logic": 2,
+      "Creativity": 2,
+      "Attention": 2
+    }
+  },
+  {
+    "name": "Prodigy Math",
+    "genre": "Математична RPG",
+    "platforms": [
+      "Mobile",
+      "Web"
+    ],
+    "minAge": 6,
+    "maxAge": 14,
+    "sessionMinutes": 25,
+    "mode": "Single",
+    "hasFreeVersion": true,
+    "rating": 8.0,
+    "description": "Пригодницька гра, де заклинання працюють через розв’язання математичних завдань.",
+    "skills": {
+      "Math": 5,
+      "Logic": 2,
+      "Memory": 2,
+      "Attention": 2
+    }
+  },
+  {
+    "name": "DragonBox Algebra 5+",
+    "genre": "Математична головоломка",
+    "platforms": [
+      "Mobile"
+    ],
+    "minAge": 5,
+    "maxAge": 12,
+    "sessionMinutes": 20,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 8.3,
+    "description": "Основи алгебри через ігрові дії з картками й монстриками.",
+    "skills": {
+      "Math": 5,
+      "Logic": 3,
+      "Planning": 2
+    }
+  },
+  {
+    "name": "Wordle",
+    "genre": "Словесна гра",
+    "platforms": [
+      "Web",
+      "Mobile"
+    ],
+    "minAge": 8,
+    "maxAge": 99,
+    "sessionMinutes": 5,
+    "mode": "Single",
+    "hasFreeVersion": true,
+    "rating": 8.3,
+    "description": "Щоденна гра на відгадування слова за шість спроб.",
+    "skills": {
+      "Language": 4,
+      "Logic": 3,
+      "Memory": 2,
+      "Attention": 2
+    }
+  },
+  {
+    "name": "Chess (Lichess)",
+    "genre": "Шахи",
+    "platforms": [
+      "Web",
+      "Mobile",
+      "PC"
+    ],
+    "minAge": 6,
+    "maxAge": 99,
+    "sessionMinutes": 30,
+    "mode": "Both",
+    "hasFreeVersion": true,
+    "rating": 9.5,
+    "description": "Шахи проти комп’ютера чи інших гравців: безкоштовна платформа з уроками й задачами.",
+    "skills": {
+      "Planning": 5,
+      "Logic": 4,
+      "Attention": 4,
+      "Memory": 3,
+      "Spatial": 3,
+      "Math": 1
+    }
+  },
+  {
+    "name": "The Legend of Zelda: Breath of the Wild",
+    "genre": "Пригоди",
+    "platforms": [
+      "Switch"
+    ],
+    "minAge": 12,
+    "maxAge": 99,
+    "sessionMinutes": 90,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 9.5,
+    "description": "Відкритий світ, де фізика й експерименти допомагають розв’язувати завдання.",
+    "skills": {
+      "Spatial": 3,
+      "Logic": 3,
+      "Planning": 3,
+      "Creativity": 3,
+      "Attention": 2
+    }
+  },
+  {
+    "name": "Little Alchemy 2",
+    "genre": "Головоломка",
+    "platforms": [
+      "Web",
+      "Mobile"
+    ],
+    "minAge": 6,
+    "maxAge": 99,
+    "sessionMinutes": 15,
+    "mode": "Single",
+    "hasFreeVersion": true,
+    "rating": 8.0,
+    "description": "Комбінування елементів для відкриття нових предметів і понять.",
+    "skills": {
+      "Creativity": 4,
+      "Logic": 3,
+      "Memory": 3,
+      "Knowledge": 2
+    }
+  },
+  {
+    "name": "Keep Talking and Nobody Explodes",
+    "genre": "Кооперативна головоломка",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch",
+      "Mobile"
+    ],
+    "minAge": 10,
+    "maxAge": 99,
+    "sessionMinutes": 20,
+    "mode": "Multi",
+    "hasFreeVersion": false,
+    "rating": 8.8,
+    "description": "Один гравець знешкоджує бомбу, інші читають інструкцію й керують по голосу.",
+    "skills": {
+      "Attention": 4,
+      "Language": 3,
+      "Memory": 3,
+      "Logic": 3,
+      "Planning": 2
+    }
+  },
+  {
+    "name": "Assassin's Creed Discovery Tour",
+    "genre": "Освітня гра",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "minAge": 12,
+    "maxAge": 99,
+    "sessionMinutes": 45,
+    "mode": "Single",
+    "hasFreeVersion": false,
+    "rating": 8.0,
+    "description": "Інтерактивні екскурсії історичними епохами без бойових дій.",
+    "skills": {
+      "Knowledge": 5,
+      "Memory": 3,
+      "Spatial": 2,
+      "Attention": 2
+    }
+  }
+]

@@ -1,0 +1,12 @@
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\bin\Debug\net8.0\EduGames.Core.deps.json
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\bin\Debug\net8.0\EduGames.Core.dll
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\bin\Debug\net8.0\EduGames.Core.pdb
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\obj\Debug\net8.0\EduGames.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\obj\Debug\net8.0\EduGames.Core.AssemblyInfoInputs.cache
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\obj\Debug\net8.0\EduGames.Core.AssemblyInfo.cs
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\obj\Debug\net8.0\EduGames.Core.csproj.CoreCompileInputs.cache
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\obj\Debug\net8.0\EduGames.Core.dll
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\obj\Debug\net8.0\refint\EduGames.Core.dll
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\obj\Debug\net8.0\EduGames.Core.pdb
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\obj\Debug\net8.0\ref\EduGames.Core.dll
+C:\Users\Techno7\source\repos\EduGameRecommender\Core\obj\Debug\net8.0\EduGames.2CE30388.Up2Date
