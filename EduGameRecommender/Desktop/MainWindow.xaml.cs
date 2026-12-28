@@ -92,9 +92,10 @@ public partial class MainWindow : Window
         RejectedExpander.Header = $"Відхилені ігри ({report.Rejected.Count})";
         RejectedExpander.Visibility = report.Rejected.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
 
-        StatusText.Text = report.Recommended.Count > 0
-            ? $"Рекомендовано ігор: {report.Recommended.Count}. Відхилено правилами: {report.Rejected.Count}."
-            : "Підходящих ігор не знайдено. Спробуйте обрати більше платформ, збільшити час або зняти обмеження.";
+        int passed = _games.Count - report.Rejected.Count;
+        StatusText.Text = report.Recommended.Count == 0
+            ? "Підходящих ігор не знайдено. Спробуйте обрати більше платформ, збільшити час або зняти обмеження."
+            : $"Пройшли відбір: {passed}. Показано найкращих: {report.Recommended.Count}. Відхилено правилами: {report.Rejected.Count}.";
     }
 
     private void OnReset(object sender, RoutedEventArgs e)
